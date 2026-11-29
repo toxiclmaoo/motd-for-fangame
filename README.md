@@ -1,0 +1,2 @@
+# motd-for-fangame
+hi
